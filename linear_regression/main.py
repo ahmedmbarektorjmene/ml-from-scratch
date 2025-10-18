@@ -27,7 +27,7 @@ model = LinearRegression()
 
 
 X = np.array([[i] for i in range(30,50)])
-Y = X / 2 + 2
+Y = X / 2 + 2 # linear function
 
 
 X_new = np.array([[6], [7], [8], [9], [10], [11], [12], [100]])
